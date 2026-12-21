@@ -146,3 +146,7 @@ sw-template.js       Service Worker 源模板，构建时注入实际的预缓�
 ## 隐私 / 安全一句话总结
 
 图片数据只存在于内存和你主动点“下载”时写入的文件里；`localStorage` 只存界面参数（水印文字这类），不存图片；Service Worker 缓存的是这个网页自己的代码文件，不是你的图片；没有任何分析、埋点、错误上报。
+
+## 许可证
+
+本项目以 [GNU Affero General Public License v3.0 或更高版本](LICENSE)（AGPL-3.0-or-later）授权。完整条款见 [`LICENSE`](LICENSE)。

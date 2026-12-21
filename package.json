@@ -2,6 +2,7 @@
   "name": "pic-guard",
   "version": "0.1.0",
   "private": true,
+  "license": "AGPL-3.0-or-later",
   "description": "面向创作者的图片发布预处理工具：降采样、明水印、盲暗水印、去元数据，纯客户端 PWA",
   "type": "module",
   "scripts": {
